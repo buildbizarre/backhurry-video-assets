@@ -1,0 +1,3987 @@
+{
+ "project": "BackHurry — Launch visuals (FR)",
+ "canvas": {
+  "width": 1280,
+  "height": 800
+ },
+ "export_scale": 3,
+ "count": 108,
+ "elements": [
+  {
+   "id": "scene1__decor-polygon",
+   "scene": "scene1",
+   "name": "decor-polygon",
+   "type": "vector",
+   "tag": "svg",
+   "bbox": {
+    "x": 0,
+    "y": 0,
+    "w": 1280,
+    "h": 800
+   },
+   "z": 1,
+   "png": null,
+   "png_px": null,
+   "svg": "svg/decor-polygon-dark.svg",
+   "text": null,
+   "style": {
+    "color": "#eaf6f4",
+    "color_raw": "rgb(234, 246, 244)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Parallaxe lente / rotation subtile en boucle"
+  },
+  {
+   "id": "scene1__logo-lockup",
+   "scene": "scene1",
+   "name": "logo-lockup",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 64,
+    "y": 54,
+    "w": 177,
+    "h": 36
+   },
+   "z": 4,
+   "png": "scene1__logo-lockup.png",
+   "png_px": {
+    "w": 531,
+    "h": 108,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "BACKHURRY",
+   "style": {
+    "color": "#eaf6f4",
+    "color_raw": "rgb(234, 246, 244)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + montée 8px"
+  },
+  {
+   "id": "scene1__logo-gem",
+   "scene": "scene1",
+   "name": "logo-gem",
+   "type": "image",
+   "tag": "img",
+   "bbox": {
+    "x": 64,
+    "y": 54,
+    "w": 36,
+    "h": 36
+   },
+   "z": 4,
+   "png": "scene1__logo-gem.png",
+   "png_px": {
+    "w": 108,
+    "h": 108,
+    "scale": 3
+   },
+   "svg": "svg/logo-gem.svg",
+   "text": null,
+   "style": {
+    "color": "#eaf6f4",
+    "color_raw": "rgb(234, 246, 244)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Entrée scale 0.8→1 + légère rotation"
+  },
+  {
+   "id": "scene1__wordmark",
+   "scene": "scene1",
+   "name": "wordmark",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 112,
+    "y": 61,
+    "w": 129,
+    "h": 23
+   },
+   "z": 4,
+   "png": "scene1__wordmark.png",
+   "png_px": {
+    "w": 387,
+    "h": 69,
+    "scale": 3
+   },
+   "svg": "svg/scene1__wordmark.svg",
+   "text": "BACKHURRY",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "18px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "2.88px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu depuis la gauche (lettres espacées)"
+  },
+  {
+   "id": "scene1__footer-url",
+   "scene": "scene1",
+   "name": "footer-url",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 730,
+    "w": 170,
+    "h": 20
+   },
+   "z": 4,
+   "png": "scene1__footer-url.png",
+   "png_px": {
+    "w": 510,
+    "h": 60,
+    "scale": 3
+   },
+   "svg": "svg/scene1__footer-url.svg",
+   "text": "app.backhurry.com",
+   "style": {
+    "color": "rgba(255, 255, 255, 0.55)",
+    "color_raw": "rgba(255, 255, 255, 0.55)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "15px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu tardif"
+  },
+  {
+   "id": "scene1__badge",
+   "scene": "scene1",
+   "name": "badge",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 185,
+    "w": 242,
+    "h": 37
+   },
+   "z": 4,
+   "png": "scene1__badge.png",
+   "png_px": {
+    "w": 726,
+    "h": 111,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Back-office no-code",
+   "style": {
+    "color": "#80cbc4",
+    "color_raw": "rgb(128, 203, 196)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "14px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "1.96px",
+    "borderRadius": "999px",
+    "background": "rgba(255, 255, 255, 0.08)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + scale 0.96→1"
+  },
+  {
+   "id": "scene1__title-line1",
+   "scene": "scene1",
+   "name": "title-line1",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 244,
+    "w": 576,
+    "h": 68
+   },
+   "z": 4,
+   "png": "scene1__title-line1.png",
+   "png_px": {
+    "w": 1728,
+    "h": 204,
+    "scale": 3
+   },
+   "svg": "svg/scene1__title-line1.svg",
+   "text": "Votre back-office.",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "66px",
+    "fontWeight": "700",
+    "lineHeight": "67.98px",
+    "letterSpacing": "-1.32px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition mot par mot, montée 20px + fondu"
+  },
+  {
+   "id": "scene1__title-line2",
+   "scene": "scene1",
+   "name": "title-line2",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 312,
+    "w": 576,
+    "h": 136
+   },
+   "z": 4,
+   "png": "scene1__title-line2.png",
+   "png_px": {
+    "w": 1728,
+    "h": 408,
+    "scale": 3
+   },
+   "svg": "svg/scene1__title-line2.svg",
+   "text": "Sans une seule ligne de code.",
+   "style": {
+    "color": "#80cbc4",
+    "color_raw": "rgb(128, 203, 196)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "66px",
+    "fontWeight": "700",
+    "lineHeight": "67.98px",
+    "letterSpacing": "-1.32px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Idem ligne 1, +0.12s"
+  },
+  {
+   "id": "scene1__subtitle",
+   "scene": "scene1",
+   "name": "subtitle",
+   "type": "text",
+   "tag": "p",
+   "bbox": {
+    "x": 64,
+    "y": 469,
+    "w": 480,
+    "h": 63
+   },
+   "z": 4,
+   "png": "scene1__subtitle.png",
+   "png_px": {
+    "w": 1440,
+    "h": 189,
+    "scale": 3
+   },
+   "svg": "svg/scene1__subtitle.svg",
+   "text": "Champs, formules, automatisations — vous contrôlez tout. L’IA vous aide quand il le faut.",
+   "style": {
+    "color": "rgba(234, 246, 244, 0.78)",
+    "color_raw": "rgba(234, 246, 244, 0.78)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "21px",
+    "fontWeight": "400",
+    "lineHeight": "31.5px",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + montée légère après le titre"
+  },
+  {
+   "id": "scene1__button",
+   "scene": "scene1",
+   "name": "button",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 562,
+    "w": 247,
+    "h": 53
+   },
+   "z": 4,
+   "png": "scene1__button.png",
+   "png_px": {
+    "w": 741,
+    "h": 159,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Créer gratuitement →",
+   "style": {
+    "color": "#00695c",
+    "color_raw": "rgb(0, 105, 92)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "18px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "13px",
+    "background": "rgb(255, 255, 255)",
+    "boxShadow": "rgba(0, 0, 0, 0.5) 0px 16px 36px -16px",
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pop (scale 0.9→1) + ombre"
+  },
+  {
+   "id": "scene1__window-cover",
+   "scene": "scene1",
+   "name": "window-cover",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 670,
+    "y": 213,
+    "w": 520,
+    "h": 374
+   },
+   "z": 2,
+   "png": "scene1__window-cover.png",
+   "png_px": {
+    "w": 1560,
+    "h": 1122,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Dashboard (chrome + 3 stats + 3 lignes)",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "30px",
+    "background": "rgb(255, 255, 255)",
+    "boxShadow": "0 30px 70px -24px rgba(4,32,30,.45), 0 8px 24px -12px rgba(4,32,30,.25)",
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Échelle 0.96→1 + ombre"
+  },
+  {
+   "id": "scene1__browser-bar",
+   "scene": "scene1",
+   "name": "browser-bar",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 671,
+    "y": 214,
+    "w": 518,
+    "h": 57
+   },
+   "z": 2,
+   "png": "scene1__browser-bar.png",
+   "png_px": {
+    "w": 1554,
+    "h": 171,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "app.backhurry.com",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": "linear-gradient(#FFFFFF, #FAFDFC)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparaît avec la fenêtre"
+  },
+  {
+   "id": "scene1__stat-records",
+   "scene": "scene1",
+   "name": "stat-records",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 693,
+    "y": 293,
+    "w": 149,
+    "h": 90
+   },
+   "z": 2,
+   "png": "scene1__stat-records.png",
+   "png_px": {
+    "w": 447,
+    "h": 270,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "124 Records",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "14px",
+    "background": "rgb(244, 248, 247)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Montée + fondu (cascade 1/3)"
+  },
+  {
+   "id": "scene1__stat-records-num",
+   "scene": "scene1",
+   "name": "stat-records-num",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 710,
+    "y": 309,
+    "w": 115,
+    "h": 39
+   },
+   "z": 3,
+   "png": "scene1__stat-records-num.png",
+   "png_px": {
+    "w": 345,
+    "h": 117,
+    "scale": 3
+   },
+   "svg": "svg/scene1__stat-records-num.svg",
+   "text": "124",
+   "style": {
+    "color": "#009688",
+    "color_raw": "rgb(0, 150, 136)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "30px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "-0.6px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Compteur 0→124"
+  },
+  {
+   "id": "scene1__stat-records-label",
+   "scene": "scene1",
+   "name": "stat-records-label",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 710,
+    "y": 349,
+    "w": 115,
+    "h": 17
+   },
+   "z": 3,
+   "png": "scene1__stat-records-label.png",
+   "png_px": {
+    "w": 345,
+    "h": 51,
+    "scale": 3
+   },
+   "svg": "svg/scene1__stat-records-label.svg",
+   "text": "Records",
+   "style": {
+    "color": "#6e8c87",
+    "color_raw": "rgb(110, 140, 135)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "13.5px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Avec la carte"
+  },
+  {
+   "id": "scene1__stat-automations",
+   "scene": "scene1",
+   "name": "stat-automations",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 855,
+    "y": 293,
+    "w": 149,
+    "h": 90
+   },
+   "z": 2,
+   "png": "scene1__stat-automations.png",
+   "png_px": {
+    "w": 447,
+    "h": 270,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "89 Automations",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "14px",
+    "background": "rgb(244, 248, 247)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Montée + fondu (2/3)"
+  },
+  {
+   "id": "scene1__stat-automations-num",
+   "scene": "scene1",
+   "name": "stat-automations-num",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 872,
+    "y": 309,
+    "w": 115,
+    "h": 39
+   },
+   "z": 3,
+   "png": "scene1__stat-automations-num.png",
+   "png_px": {
+    "w": 345,
+    "h": 117,
+    "scale": 3
+   },
+   "svg": "svg/scene1__stat-automations-num.svg",
+   "text": "89",
+   "style": {
+    "color": "#4db6ac",
+    "color_raw": "rgb(77, 182, 172)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "30px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "-0.6px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Compteur 0→89"
+  },
+  {
+   "id": "scene1__stat-automations-label",
+   "scene": "scene1",
+   "name": "stat-automations-label",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 872,
+    "y": 349,
+    "w": 115,
+    "h": 17
+   },
+   "z": 3,
+   "png": "scene1__stat-automations-label.png",
+   "png_px": {
+    "w": 345,
+    "h": 51,
+    "scale": 3
+   },
+   "svg": "svg/scene1__stat-automations-label.svg",
+   "text": "Automations",
+   "style": {
+    "color": "#6e8c87",
+    "color_raw": "rgb(110, 140, 135)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "13.5px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Avec la carte"
+  },
+  {
+   "id": "scene1__stat-uptime",
+   "scene": "scene1",
+   "name": "stat-uptime",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 1018,
+    "y": 293,
+    "w": 149,
+    "h": 90
+   },
+   "z": 2,
+   "png": "scene1__stat-uptime.png",
+   "png_px": {
+    "w": 447,
+    "h": 270,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "98% Uptime",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "14px",
+    "background": "rgb(244, 248, 247)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Montée + fondu (3/3)"
+  },
+  {
+   "id": "scene1__stat-uptime-num",
+   "scene": "scene1",
+   "name": "stat-uptime-num",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 1035,
+    "y": 309,
+    "w": 115,
+    "h": 39
+   },
+   "z": 3,
+   "png": "scene1__stat-uptime-num.png",
+   "png_px": {
+    "w": 345,
+    "h": 117,
+    "scale": 3
+   },
+   "svg": "svg/scene1__stat-uptime-num.svg",
+   "text": "98%",
+   "style": {
+    "color": "#80cbc4",
+    "color_raw": "rgb(128, 203, 196)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "30px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "-0.6px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Compteur 0→98%"
+  },
+  {
+   "id": "scene1__stat-uptime-label",
+   "scene": "scene1",
+   "name": "stat-uptime-label",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 1035,
+    "y": 349,
+    "w": 115,
+    "h": 17
+   },
+   "z": 3,
+   "png": "scene1__stat-uptime-label.png",
+   "png_px": {
+    "w": 345,
+    "h": 51,
+    "scale": 3
+   },
+   "svg": "svg/scene1__stat-uptime-label.svg",
+   "text": "Uptime",
+   "style": {
+    "color": "#6e8c87",
+    "color_raw": "rgb(110, 140, 135)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "13.5px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Avec la carte"
+  },
+  {
+   "id": "scene1__row-northbeam",
+   "scene": "scene1",
+   "name": "row-northbeam",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 693,
+    "y": 400,
+    "w": 474,
+    "h": 55
+   },
+   "z": 2,
+   "png": "scene1__row-northbeam.png",
+   "png_px": {
+    "w": 1422,
+    "h": 165,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "N Northbeam · Active",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition (stagger 1)"
+  },
+  {
+   "id": "scene1__row-northbeam-avatar",
+   "scene": "scene1",
+   "name": "row-northbeam-avatar",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 693,
+    "y": 412,
+    "w": 30,
+    "h": 30
+   },
+   "z": 3,
+   "png": "scene1__row-northbeam-avatar.png",
+   "png_px": {
+    "w": 90,
+    "h": 90,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "N",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "13px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "50%",
+    "background": "rgb(0, 137, 123)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pop"
+  },
+  {
+   "id": "scene1__row-northbeam-status",
+   "scene": "scene1",
+   "name": "row-northbeam-status",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 1095,
+    "y": 415,
+    "w": 72,
+    "h": 25
+   },
+   "z": 3,
+   "png": "scene1__row-northbeam-status.png",
+   "png_px": {
+    "w": 216,
+    "h": 75,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Active",
+   "style": {
+    "color": "#00796b",
+    "color_raw": "rgb(0, 121, 107)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "13px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "999px",
+    "background": "rgb(224, 242, 241)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pastille qui s'allume"
+  },
+  {
+   "id": "scene1__row-lumen",
+   "scene": "scene1",
+   "name": "row-lumen",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 693,
+    "y": 455,
+    "w": 474,
+    "h": 55
+   },
+   "z": 2,
+   "png": "scene1__row-lumen.png",
+   "png_px": {
+    "w": 1422,
+    "h": 165,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "L Lumen Studio · In progress",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition (stagger 2)"
+  },
+  {
+   "id": "scene1__row-lumen-avatar",
+   "scene": "scene1",
+   "name": "row-lumen-avatar",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 693,
+    "y": 467,
+    "w": 30,
+    "h": 30
+   },
+   "z": 3,
+   "png": "scene1__row-lumen-avatar.png",
+   "png_px": {
+    "w": 90,
+    "h": 90,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "L",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "13px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "50%",
+    "background": "rgb(38, 166, 154)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pop"
+  },
+  {
+   "id": "scene1__row-lumen-status",
+   "scene": "scene1",
+   "name": "row-lumen-status",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 1065,
+    "y": 470,
+    "w": 102,
+    "h": 25
+   },
+   "z": 3,
+   "png": "scene1__row-lumen-status.png",
+   "png_px": {
+    "w": 306,
+    "h": 75,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "In progress",
+   "style": {
+    "color": "#c2651f",
+    "color_raw": "rgb(194, 101, 31)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "13px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "999px",
+    "background": "rgb(255, 243, 230)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pastille qui s'allume"
+  },
+  {
+   "id": "scene1__row-vela",
+   "scene": "scene1",
+   "name": "row-vela",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 693,
+    "y": 510,
+    "w": 474,
+    "h": 54
+   },
+   "z": 2,
+   "png": "scene1__row-vela.png",
+   "png_px": {
+    "w": 1422,
+    "h": 162,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "V Vela & Co · Active",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition (stagger 3)"
+  },
+  {
+   "id": "scene1__row-vela-avatar",
+   "scene": "scene1",
+   "name": "row-vela-avatar",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 693,
+    "y": 522,
+    "w": 30,
+    "h": 30
+   },
+   "z": 3,
+   "png": "scene1__row-vela-avatar.png",
+   "png_px": {
+    "w": 90,
+    "h": 90,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "V",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "13px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "50%",
+    "background": "rgb(0, 105, 92)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pop"
+  },
+  {
+   "id": "scene1__row-vela-status",
+   "scene": "scene1",
+   "name": "row-vela-status",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 1095,
+    "y": 525,
+    "w": 72,
+    "h": 25
+   },
+   "z": 3,
+   "png": "scene1__row-vela-status.png",
+   "png_px": {
+    "w": 216,
+    "h": 75,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Active",
+   "style": {
+    "color": "#00796b",
+    "color_raw": "rgb(0, 121, 107)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "13px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "999px",
+    "background": "rgb(224, 242, 241)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pastille qui s'allume"
+  },
+  {
+   "id": "scene2__decor-polygon",
+   "scene": "scene2",
+   "name": "decor-polygon",
+   "type": "vector",
+   "tag": "svg",
+   "bbox": {
+    "x": 0,
+    "y": 0,
+    "w": 1280,
+    "h": 800
+   },
+   "z": 1,
+   "png": null,
+   "png_px": null,
+   "svg": "svg/decor-polygon-light.svg",
+   "text": null,
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Parallaxe lente / rotation subtile en boucle"
+  },
+  {
+   "id": "scene2__logo-lockup",
+   "scene": "scene2",
+   "name": "logo-lockup",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 64,
+    "y": 54,
+    "w": 177,
+    "h": 36
+   },
+   "z": 4,
+   "png": "scene2__logo-lockup.png",
+   "png_px": {
+    "w": 531,
+    "h": 108,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "BACKHURRY",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + montée 8px"
+  },
+  {
+   "id": "scene2__logo-gem",
+   "scene": "scene2",
+   "name": "logo-gem",
+   "type": "image",
+   "tag": "img",
+   "bbox": {
+    "x": 64,
+    "y": 54,
+    "w": 36,
+    "h": 36
+   },
+   "z": 4,
+   "png": "scene2__logo-gem.png",
+   "png_px": {
+    "w": 108,
+    "h": 108,
+    "scale": 3
+   },
+   "svg": "svg/logo-gem.svg",
+   "text": null,
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Entrée scale 0.8→1 + légère rotation"
+  },
+  {
+   "id": "scene2__wordmark",
+   "scene": "scene2",
+   "name": "wordmark",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 112,
+    "y": 61,
+    "w": 129,
+    "h": 23
+   },
+   "z": 4,
+   "png": "scene2__wordmark.png",
+   "png_px": {
+    "w": 387,
+    "h": 69,
+    "scale": 3
+   },
+   "svg": "svg/scene2__wordmark.svg",
+   "text": "BACKHURRY",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "18px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "2.88px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu depuis la gauche (lettres espacées)"
+  },
+  {
+   "id": "scene2__footer-url",
+   "scene": "scene2",
+   "name": "footer-url",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 730,
+    "w": 170,
+    "h": 20
+   },
+   "z": 4,
+   "png": "scene2__footer-url.png",
+   "png_px": {
+    "w": 510,
+    "h": 60,
+    "scale": 3
+   },
+   "svg": "svg/scene2__footer-url.svg",
+   "text": "app.backhurry.com",
+   "style": {
+    "color": "#6e8c87",
+    "color_raw": "rgb(110, 140, 135)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "15px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu tardif"
+  },
+  {
+   "id": "scene2__badge",
+   "scene": "scene2",
+   "name": "badge",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 246,
+    "w": 221,
+    "h": 37
+   },
+   "z": 4,
+   "png": "scene2__badge.png",
+   "png_px": {
+    "w": 663,
+    "h": 111,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Propulsé par l’IA",
+   "style": {
+    "color": "#00796b",
+    "color_raw": "rgb(0, 121, 107)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "14px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "1.96px",
+    "borderRadius": "999px",
+    "background": "rgb(224, 242, 241)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + scale 0.96→1"
+  },
+  {
+   "id": "scene2__title-line1",
+   "scene": "scene2",
+   "name": "title-line1",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 301,
+    "w": 484,
+    "h": 67
+   },
+   "z": 4,
+   "png": "scene2__title-line1.png",
+   "png_px": {
+    "w": 1452,
+    "h": 201,
+    "scale": 3
+   },
+   "svg": "svg/scene2__title-line1.svg",
+   "text": "Décrivez.",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "64px",
+    "fontWeight": "700",
+    "lineHeight": "66.56px",
+    "letterSpacing": "-1.28px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition mot par mot, montée 20px + fondu"
+  },
+  {
+   "id": "scene2__title-line2",
+   "scene": "scene2",
+   "name": "title-line2",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 367,
+    "w": 484,
+    "h": 67
+   },
+   "z": 4,
+   "png": "scene2__title-line2.png",
+   "png_px": {
+    "w": 1452,
+    "h": 201,
+    "scale": 3
+   },
+   "svg": "svg/scene2__title-line2.svg",
+   "text": "L’IA construit.",
+   "style": {
+    "color": "#00796b",
+    "color_raw": "rgb(0, 121, 107)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "64px",
+    "fontWeight": "700",
+    "lineHeight": "66.56px",
+    "letterSpacing": "-1.28px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Idem ligne 1, +0.12s"
+  },
+  {
+   "id": "scene2__subtitle",
+   "scene": "scene2",
+   "name": "subtitle",
+   "type": "text",
+   "tag": "p",
+   "bbox": {
+    "x": 64,
+    "y": 456,
+    "w": 430,
+    "h": 98
+   },
+   "z": 4,
+   "png": "scene2__subtitle.png",
+   "png_px": {
+    "w": 1290,
+    "h": 294,
+    "scale": 3
+   },
+   "svg": "svg/scene2__subtitle.svg",
+   "text": "Expliquez votre besoin en langage naturel. L’IA génère entités, champs et relations — instantanément.",
+   "style": {
+    "color": "#3d605a",
+    "color_raw": "rgb(61, 96, 90)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "21px",
+    "fontWeight": "400",
+    "lineHeight": "32.55px",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + montée légère après le titre"
+  },
+  {
+   "id": "scene2__window-ai",
+   "scene": "scene2",
+   "name": "window-ai",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 608,
+    "y": 156,
+    "w": 560,
+    "h": 488
+   },
+   "z": 2,
+   "png": "scene2__window-ai.png",
+   "png_px": {
+    "w": 1680,
+    "h": 1464,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Fenêtre IA (prompt + entité Clients + 5 champs)",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "22px",
+    "background": "rgb(255, 255, 255)",
+    "boxShadow": "0 30px 70px -24px rgba(4,32,30,.45), 0 8px 24px -12px rgba(4,32,30,.25)",
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Échelle 0.96→1 + ombre"
+  },
+  {
+   "id": "scene2__browser-bar",
+   "scene": "scene2",
+   "name": "browser-bar",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 609,
+    "y": 157,
+    "w": 558,
+    "h": 57
+   },
+   "z": 2,
+   "png": "scene2__browser-bar.png",
+   "png_px": {
+    "w": 1674,
+    "h": 171,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "app.backhurry.com",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": "linear-gradient(#FFFFFF, #FAFDFC)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparaît avec la fenêtre"
+  },
+  {
+   "id": "scene2__prompt-bar",
+   "scene": "scene2",
+   "name": "prompt-bar",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 631,
+    "y": 236,
+    "w": 514,
+    "h": 60
+   },
+   "z": 2,
+   "png": "scene2__prompt-bar.png",
+   "png_px": {
+    "w": 1542,
+    "h": 180,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "“Build a CRM to track my agency clients” ↵",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16.5px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "14px",
+    "background": "linear-gradient(120deg, #00897B, #00695C)",
+    "boxShadow": "0 10px 24px -10px rgba(0,105,92,.55)",
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Texte tapé caractère par caractère puis ↵"
+  },
+  {
+   "id": "scene2__entity-card",
+   "scene": "scene2",
+   "name": "entity-card",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 631,
+    "y": 314,
+    "w": 514,
+    "h": 305
+   },
+   "z": 2,
+   "png": "scene2__entity-card.png",
+   "png_px": {
+    "w": 1542,
+    "h": 915,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Clients · AI generated + 5 champs",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "16px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Slide-in après le prompt"
+  },
+  {
+   "id": "scene2__entity-header",
+   "scene": "scene2",
+   "name": "entity-header",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 632,
+    "y": 315,
+    "w": 512,
+    "h": 52
+   },
+   "z": 2,
+   "png": "scene2__entity-header.png",
+   "png_px": {
+    "w": 1536,
+    "h": 156,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Clients · AI generated",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "17px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": "rgb(244, 248, 247)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Avec la carte entité"
+  },
+  {
+   "id": "scene2__ai-badge",
+   "scene": "scene2",
+   "name": "ai-badge",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 1008,
+    "y": 328,
+    "w": 120,
+    "h": 25
+   },
+   "z": 2,
+   "png": "scene2__ai-badge.png",
+   "png_px": {
+    "w": 360,
+    "h": 75,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "AI generated",
+   "style": {
+    "color": "#00796b",
+    "color_raw": "rgb(0, 121, 107)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "13px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "999px",
+    "background": "rgb(224, 242, 241)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Étincelle + fondu"
+  },
+  {
+   "id": "scene2__field-1",
+   "scene": "scene2",
+   "name": "field-1",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 632,
+    "y": 366,
+    "w": 512,
+    "h": 51
+   },
+   "z": 2,
+   "png": "scene2__field-1.png",
+   "png_px": {
+    "w": 1536,
+    "h": 153,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Company name · Text",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "15.5px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Chute en cascade (1)"
+  },
+  {
+   "id": "scene2__field-2",
+   "scene": "scene2",
+   "name": "field-2",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 632,
+    "y": 417,
+    "w": 512,
+    "h": 51
+   },
+   "z": 2,
+   "png": "scene2__field-2.png",
+   "png_px": {
+    "w": 1536,
+    "h": 153,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Contact email · Email",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "15.5px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Chute (2)"
+  },
+  {
+   "id": "scene2__field-3",
+   "scene": "scene2",
+   "name": "field-3",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 632,
+    "y": 467,
+    "w": 512,
+    "h": 51
+   },
+   "z": 2,
+   "png": "scene2__field-3.png",
+   "png_px": {
+    "w": 1536,
+    "h": 153,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Status · Select",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "15.5px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Chute (3)"
+  },
+  {
+   "id": "scene2__field-4",
+   "scene": "scene2",
+   "name": "field-4",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 632,
+    "y": 518,
+    "w": 512,
+    "h": 51
+   },
+   "z": 2,
+   "png": "scene2__field-4.png",
+   "png_px": {
+    "w": 1536,
+    "h": 153,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Monthly revenue · Currency",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "15.5px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Chute (4)"
+  },
+  {
+   "id": "scene2__field-5",
+   "scene": "scene2",
+   "name": "field-5",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 632,
+    "y": 568,
+    "w": 512,
+    "h": 50
+   },
+   "z": 2,
+   "png": "scene2__field-5.png",
+   "png_px": {
+    "w": 1536,
+    "h": 150,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Signed contract · Signature",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "15.5px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Chute (5)"
+  },
+  {
+   "id": "scene3__decor-polygon",
+   "scene": "scene3",
+   "name": "decor-polygon",
+   "type": "vector",
+   "tag": "svg",
+   "bbox": {
+    "x": 0,
+    "y": 0,
+    "w": 1280,
+    "h": 800
+   },
+   "z": 1,
+   "png": null,
+   "png_px": null,
+   "svg": "svg/decor-polygon-light.svg",
+   "text": null,
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Parallaxe lente / rotation subtile en boucle"
+  },
+  {
+   "id": "scene3__logo-lockup",
+   "scene": "scene3",
+   "name": "logo-lockup",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 64,
+    "y": 54,
+    "w": 177,
+    "h": 36
+   },
+   "z": 4,
+   "png": "scene3__logo-lockup.png",
+   "png_px": {
+    "w": 531,
+    "h": 108,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "BACKHURRY",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + montée 8px"
+  },
+  {
+   "id": "scene3__logo-gem",
+   "scene": "scene3",
+   "name": "logo-gem",
+   "type": "image",
+   "tag": "img",
+   "bbox": {
+    "x": 64,
+    "y": 54,
+    "w": 36,
+    "h": 36
+   },
+   "z": 4,
+   "png": "scene3__logo-gem.png",
+   "png_px": {
+    "w": 108,
+    "h": 108,
+    "scale": 3
+   },
+   "svg": "svg/logo-gem.svg",
+   "text": null,
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Entrée scale 0.8→1 + légère rotation"
+  },
+  {
+   "id": "scene3__wordmark",
+   "scene": "scene3",
+   "name": "wordmark",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 112,
+    "y": 61,
+    "w": 129,
+    "h": 23
+   },
+   "z": 4,
+   "png": "scene3__wordmark.png",
+   "png_px": {
+    "w": 387,
+    "h": 69,
+    "scale": 3
+   },
+   "svg": "svg/scene3__wordmark.svg",
+   "text": "BACKHURRY",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "18px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "2.88px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu depuis la gauche (lettres espacées)"
+  },
+  {
+   "id": "scene3__footer-url",
+   "scene": "scene3",
+   "name": "footer-url",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 730,
+    "w": 170,
+    "h": 20
+   },
+   "z": 4,
+   "png": "scene3__footer-url.png",
+   "png_px": {
+    "w": 510,
+    "h": 60,
+    "scale": 3
+   },
+   "svg": "svg/scene3__footer-url.svg",
+   "text": "app.backhurry.com",
+   "style": {
+    "color": "#6e8c87",
+    "color_raw": "rgb(110, 140, 135)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "15px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu tardif"
+  },
+  {
+   "id": "scene3__badge",
+   "scene": "scene3",
+   "name": "badge",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 180,
+    "w": 294,
+    "h": 37
+   },
+   "z": 4,
+   "png": "scene3__badge.png",
+   "png_px": {
+    "w": 882,
+    "h": 111,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Construisez sans limites",
+   "style": {
+    "color": "#00796b",
+    "color_raw": "rgb(0, 121, 107)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "14px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "1.96px",
+    "borderRadius": "999px",
+    "background": "rgb(224, 242, 241)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + scale 0.96→1"
+  },
+  {
+   "id": "scene3__title-line1",
+   "scene": "scene3",
+   "name": "title-line1",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 234,
+    "w": 461,
+    "h": 133
+   },
+   "z": 4,
+   "png": "scene3__title-line1.png",
+   "png_px": {
+    "w": 1383,
+    "h": 399,
+    "scale": 3
+   },
+   "svg": "svg/scene3__title-line1.svg",
+   "text": "Champs illimités.",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "64px",
+    "fontWeight": "700",
+    "lineHeight": "66.56px",
+    "letterSpacing": "-1.28px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition mot par mot, montée 20px + fondu"
+  },
+  {
+   "id": "scene3__title-line2",
+   "scene": "scene3",
+   "name": "title-line2",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 367,
+    "w": 461,
+    "h": 133
+   },
+   "z": 4,
+   "png": "scene3__title-line2.png",
+   "png_px": {
+    "w": 1383,
+    "h": 399,
+    "scale": 3
+   },
+   "svg": "svg/scene3__title-line2.svg",
+   "text": "Formules visuelles.",
+   "style": {
+    "color": "#00796b",
+    "color_raw": "rgb(0, 121, 107)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "64px",
+    "fontWeight": "700",
+    "lineHeight": "66.56px",
+    "letterSpacing": "-1.28px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Idem ligne 1, +0.12s"
+  },
+  {
+   "id": "scene3__subtitle",
+   "scene": "scene3",
+   "name": "subtitle",
+   "type": "text",
+   "tag": "p",
+   "bbox": {
+    "x": 64,
+    "y": 523,
+    "w": 420,
+    "h": 98
+   },
+   "z": 4,
+   "png": "scene3__subtitle.png",
+   "png_px": {
+    "w": 1260,
+    "h": 294,
+    "scale": 3
+   },
+   "svg": "svg/scene3__subtitle.svg",
+   "text": "50+ types de champs. Calculs automatiques en glissant des nœuds. Ajoutez tout, à tout moment.",
+   "style": {
+    "color": "#3d605a",
+    "color_raw": "rgb(61, 96, 90)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "21px",
+    "fontWeight": "400",
+    "lineHeight": "32.55px",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + montée légère après le titre"
+  },
+  {
+   "id": "scene3__window-fields",
+   "scene": "scene3",
+   "name": "window-fields",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 581,
+    "y": 264,
+    "w": 520,
+    "h": 273
+   },
+   "z": 2,
+   "png": "scene3__window-fields.png",
+   "png_px": {
+    "w": 1560,
+    "h": 819,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Tableau Clients (en-tête + 3 lignes : revenue, commission, statut)",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "22px",
+    "background": "rgb(255, 255, 255)",
+    "boxShadow": "0 30px 70px -24px rgba(4,32,30,.45), 0 8px 24px -12px rgba(4,32,30,.25)",
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Échelle 0.96→1 + ombre"
+  },
+  {
+   "id": "scene3__browser-bar",
+   "scene": "scene3",
+   "name": "browser-bar",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 582,
+    "y": 265,
+    "w": 518,
+    "h": 57
+   },
+   "z": 2,
+   "png": "scene3__browser-bar.png",
+   "png_px": {
+    "w": 1554,
+    "h": 171,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "app.backhurry.com",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": "linear-gradient(#FFFFFF, #FAFDFC)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparaît avec la fenêtre"
+  },
+  {
+   "id": "scene3__table-head",
+   "scene": "scene3",
+   "name": "table-head",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 582,
+    "y": 321,
+    "w": 518,
+    "h": 45
+   },
+   "z": 2,
+   "png": "scene3__table-head.png",
+   "png_px": {
+    "w": 1554,
+    "h": 135,
+    "scale": 3
+   },
+   "svg": "svg/scene3__table-head.svg",
+   "text": "Client · Revenue · Commission · Status",
+   "style": {
+    "color": "#6e8c87",
+    "color_raw": "rgb(110, 140, 135)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "13px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Avec la fenêtre"
+  },
+  {
+   "id": "scene3__trow-1",
+   "scene": "scene3",
+   "name": "trow-1",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 582,
+    "y": 366,
+    "w": 518,
+    "h": 57
+   },
+   "z": 2,
+   "png": "scene3__trow-1.png",
+   "png_px": {
+    "w": 1554,
+    "h": 171,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "N Northbeam · €4,200 · €630 · Active",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition (stagger 1)"
+  },
+  {
+   "id": "scene3__trow-1-avatar",
+   "scene": "scene3",
+   "name": "trow-1-avatar",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 598,
+    "y": 379,
+    "w": 30,
+    "h": 30
+   },
+   "z": 3,
+   "png": "scene3__trow-1-avatar.png",
+   "png_px": {
+    "w": 90,
+    "h": 90,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "N",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "13px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "50%",
+    "background": "rgb(0, 137, 123)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pop"
+  },
+  {
+   "id": "scene3__trow-1-status",
+   "scene": "scene3",
+   "name": "trow-1-status",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 973,
+    "y": 382,
+    "w": 72,
+    "h": 25
+   },
+   "z": 3,
+   "png": "scene3__trow-1-status.png",
+   "png_px": {
+    "w": 216,
+    "h": 75,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Active",
+   "style": {
+    "color": "#00796b",
+    "color_raw": "rgb(0, 121, 107)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "13px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "999px",
+    "background": "rgb(224, 242, 241)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pastille qui s'allume"
+  },
+  {
+   "id": "scene3__trow-2",
+   "scene": "scene3",
+   "name": "trow-2",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 582,
+    "y": 423,
+    "w": 518,
+    "h": 57
+   },
+   "z": 2,
+   "png": "scene3__trow-2.png",
+   "png_px": {
+    "w": 1554,
+    "h": 171,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "L Lumen Studio · €2,750 · €412 · In progress",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition (stagger 2)"
+  },
+  {
+   "id": "scene3__trow-2-avatar",
+   "scene": "scene3",
+   "name": "trow-2-avatar",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 598,
+    "y": 436,
+    "w": 30,
+    "h": 30
+   },
+   "z": 3,
+   "png": "scene3__trow-2-avatar.png",
+   "png_px": {
+    "w": 90,
+    "h": 90,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "L",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "13px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "50%",
+    "background": "rgb(38, 166, 154)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pop"
+  },
+  {
+   "id": "scene3__trow-2-status",
+   "scene": "scene3",
+   "name": "trow-2-status",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 973,
+    "y": 439,
+    "w": 102,
+    "h": 25
+   },
+   "z": 3,
+   "png": "scene3__trow-2-status.png",
+   "png_px": {
+    "w": 306,
+    "h": 75,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "In progress",
+   "style": {
+    "color": "#c2651f",
+    "color_raw": "rgb(194, 101, 31)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "13px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "999px",
+    "background": "rgb(255, 243, 230)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pastille qui s'allume"
+  },
+  {
+   "id": "scene3__trow-3",
+   "scene": "scene3",
+   "name": "trow-3",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 582,
+    "y": 480,
+    "w": 518,
+    "h": 56
+   },
+   "z": 2,
+   "png": "scene3__trow-3.png",
+   "png_px": {
+    "w": 1554,
+    "h": 168,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "V Vela & Co · €6,900 · €1,035 · Active",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition (stagger 3)"
+  },
+  {
+   "id": "scene3__trow-3-avatar",
+   "scene": "scene3",
+   "name": "trow-3-avatar",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 598,
+    "y": 493,
+    "w": 30,
+    "h": 30
+   },
+   "z": 3,
+   "png": "scene3__trow-3-avatar.png",
+   "png_px": {
+    "w": 90,
+    "h": 90,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "V",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "13px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "50%",
+    "background": "rgb(0, 105, 92)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pop"
+  },
+  {
+   "id": "scene3__trow-3-status",
+   "scene": "scene3",
+   "name": "trow-3-status",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 973,
+    "y": 496,
+    "w": 72,
+    "h": 25
+   },
+   "z": 3,
+   "png": "scene3__trow-3-status.png",
+   "png_px": {
+    "w": 216,
+    "h": 75,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Active",
+   "style": {
+    "color": "#00796b",
+    "color_raw": "rgb(0, 121, 107)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "13px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "999px",
+    "background": "rgb(224, 242, 241)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pastille qui s'allume"
+  },
+  {
+   "id": "scene3__formula-card",
+   "scene": "scene3",
+   "name": "formula-card",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 797,
+    "y": 373,
+    "w": 330,
+    "h": 194
+   },
+   "z": 6,
+   "png": "scene3__formula-card.png",
+   "png_px": {
+    "w": 990,
+    "h": 582,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Formula · Commission (Revenue × Rate = …) + chips",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "18px",
+    "background": "rgb(255, 255, 255)",
+    "boxShadow": "0 30px 70px -24px rgba(4,32,30,.45), 0 8px 24px -12px rgba(4,32,30,.25)",
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Slide-in coin bas-droit"
+  },
+  {
+   "id": "scene3__formula-diagram",
+   "scene": "scene3",
+   "name": "formula-diagram",
+   "type": "vector",
+   "tag": "svg",
+   "bbox": {
+    "x": 814,
+    "y": 419,
+    "w": 296,
+    "h": 96
+   },
+   "z": 6,
+   "png": "scene3__formula-diagram.png",
+   "png_px": {
+    "w": 888,
+    "h": 288,
+    "scale": 3
+   },
+   "svg": "svg/formula-diagram.svg",
+   "text": "Revenue × Rate =",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "12.5px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Nœuds Revenue × Rate qui se connectent jusqu'au ="
+  },
+  {
+   "id": "scene3__chip-types",
+   "scene": "scene3",
+   "name": "chip-types",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 814,
+    "y": 521,
+    "w": 83,
+    "h": 28
+   },
+   "z": 4,
+   "png": "scene3__chip-types.png",
+   "png_px": {
+    "w": 249,
+    "h": 84,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "50+ types",
+   "style": {
+    "color": "#3d605a",
+    "color_raw": "rgb(61, 96, 90)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "12.5px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "999px",
+    "background": "rgb(244, 248, 247)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu décalé"
+  },
+  {
+   "id": "scene3__chip-autocalc",
+   "scene": "scene3",
+   "name": "chip-autocalc",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 904,
+    "y": 521,
+    "w": 83,
+    "h": 28
+   },
+   "z": 4,
+   "png": "scene3__chip-autocalc.png",
+   "png_px": {
+    "w": 249,
+    "h": 84,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Auto-calc",
+   "style": {
+    "color": "#3d605a",
+    "color_raw": "rgb(61, 96, 90)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "12.5px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "999px",
+    "background": "rgb(244, 248, 247)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu décalé"
+  },
+  {
+   "id": "scene4__decor-polygon",
+   "scene": "scene4",
+   "name": "decor-polygon",
+   "type": "vector",
+   "tag": "svg",
+   "bbox": {
+    "x": 0,
+    "y": 0,
+    "w": 1280,
+    "h": 800
+   },
+   "z": 1,
+   "png": null,
+   "png_px": null,
+   "svg": "svg/decor-polygon-dark.svg",
+   "text": null,
+   "style": {
+    "color": "#eaf6f4",
+    "color_raw": "rgb(234, 246, 244)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Parallaxe lente / rotation subtile en boucle"
+  },
+  {
+   "id": "scene4__logo-lockup",
+   "scene": "scene4",
+   "name": "logo-lockup",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 64,
+    "y": 54,
+    "w": 177,
+    "h": 36
+   },
+   "z": 4,
+   "png": "scene4__logo-lockup.png",
+   "png_px": {
+    "w": 531,
+    "h": 108,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "BACKHURRY",
+   "style": {
+    "color": "#eaf6f4",
+    "color_raw": "rgb(234, 246, 244)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + montée 8px"
+  },
+  {
+   "id": "scene4__logo-gem",
+   "scene": "scene4",
+   "name": "logo-gem",
+   "type": "image",
+   "tag": "img",
+   "bbox": {
+    "x": 64,
+    "y": 54,
+    "w": 36,
+    "h": 36
+   },
+   "z": 4,
+   "png": "scene4__logo-gem.png",
+   "png_px": {
+    "w": 108,
+    "h": 108,
+    "scale": 3
+   },
+   "svg": "svg/logo-gem.svg",
+   "text": null,
+   "style": {
+    "color": "#eaf6f4",
+    "color_raw": "rgb(234, 246, 244)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Entrée scale 0.8→1 + légère rotation"
+  },
+  {
+   "id": "scene4__wordmark",
+   "scene": "scene4",
+   "name": "wordmark",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 112,
+    "y": 61,
+    "w": 129,
+    "h": 23
+   },
+   "z": 4,
+   "png": "scene4__wordmark.png",
+   "png_px": {
+    "w": 387,
+    "h": 69,
+    "scale": 3
+   },
+   "svg": "svg/scene4__wordmark.svg",
+   "text": "BACKHURRY",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "18px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "2.88px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu depuis la gauche (lettres espacées)"
+  },
+  {
+   "id": "scene4__footer-url",
+   "scene": "scene4",
+   "name": "footer-url",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 730,
+    "w": 170,
+    "h": 20
+   },
+   "z": 4,
+   "png": "scene4__footer-url.png",
+   "png_px": {
+    "w": 510,
+    "h": 60,
+    "scale": 3
+   },
+   "svg": "svg/scene4__footer-url.svg",
+   "text": "app.backhurry.com",
+   "style": {
+    "color": "rgba(255, 255, 255, 0.55)",
+    "color_raw": "rgba(255, 255, 255, 0.55)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "15px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu tardif"
+  },
+  {
+   "id": "scene4__badge",
+   "scene": "scene4",
+   "name": "badge",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 246,
+    "w": 263,
+    "h": 37
+   },
+   "z": 4,
+   "png": "scene4__badge.png",
+   "png_px": {
+    "w": 789,
+    "h": 111,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Pour les développeurs",
+   "style": {
+    "color": "#80cbc4",
+    "color_raw": "rgb(128, 203, 196)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "14px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "1.96px",
+    "borderRadius": "999px",
+    "background": "rgba(255, 255, 255, 0.08)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + scale 0.96→1"
+  },
+  {
+   "id": "scene4__title-line1",
+   "scene": "scene4",
+   "name": "title-line1",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 301,
+    "w": 484,
+    "h": 67
+   },
+   "z": 4,
+   "png": "scene4__title-line1.png",
+   "png_px": {
+    "w": 1452,
+    "h": 201,
+    "scale": 3
+   },
+   "svg": "svg/scene4__title-line1.svg",
+   "text": "Intégrez",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "64px",
+    "fontWeight": "700",
+    "lineHeight": "66.56px",
+    "letterSpacing": "-1.28px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition mot par mot, montée 20px + fondu"
+  },
+  {
+   "id": "scene4__title-line2",
+   "scene": "scene4",
+   "name": "title-line2",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 367,
+    "w": 484,
+    "h": 67
+   },
+   "z": 4,
+   "png": "scene4__title-line2.png",
+   "png_px": {
+    "w": 1452,
+    "h": 201,
+    "scale": 3
+   },
+   "svg": "svg/scene4__title-line2.svg",
+   "text": "partout.",
+   "style": {
+    "color": "#80cbc4",
+    "color_raw": "rgb(128, 203, 196)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "64px",
+    "fontWeight": "700",
+    "lineHeight": "66.56px",
+    "letterSpacing": "-1.28px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Idem ligne 1, +0.12s"
+  },
+  {
+   "id": "scene4__subtitle",
+   "scene": "scene4",
+   "name": "subtitle",
+   "type": "text",
+   "tag": "p",
+   "bbox": {
+    "x": 64,
+    "y": 456,
+    "w": 430,
+    "h": 98
+   },
+   "z": 4,
+   "png": "scene4__subtitle.png",
+   "png_px": {
+    "w": 1290,
+    "h": 294,
+    "scale": 3
+   },
+   "svg": "svg/scene4__subtitle.svg",
+   "text": "API REST auto-générée, liens magiques sécurisés, un plugin WordPress. Vos données, où vous voulez.",
+   "style": {
+    "color": "rgba(234, 246, 244, 0.78)",
+    "color_raw": "rgba(234, 246, 244, 0.78)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "21px",
+    "fontWeight": "400",
+    "lineHeight": "32.55px",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + montée légère après le titre"
+  },
+  {
+   "id": "scene4__window-api",
+   "scene": "scene4",
+   "name": "window-api",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 608,
+    "y": 235,
+    "w": 560,
+    "h": 330
+   },
+   "z": 2,
+   "png": "scene4__window-api.png",
+   "png_px": {
+    "w": 1680,
+    "h": 990,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Fenêtre code (requête GET + 200 OK + corps JSON)",
+   "style": {
+    "color": "#eaf6f4",
+    "color_raw": "rgb(234, 246, 244)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "22px",
+    "background": "rgb(6, 52, 50)",
+    "boxShadow": "0 30px 70px -24px rgba(4,32,30,.45), 0 8px 24px -12px rgba(4,32,30,.25)",
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Échelle 0.96→1 + ombre"
+  },
+  {
+   "id": "scene4__browser-bar",
+   "scene": "scene4",
+   "name": "browser-bar",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 609,
+    "y": 236,
+    "w": 558,
+    "h": 57
+   },
+   "z": 2,
+   "png": "scene4__browser-bar.png",
+   "png_px": {
+    "w": 1674,
+    "h": 171,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "api.backhurry.com",
+   "style": {
+    "color": "#eaf6f4",
+    "color_raw": "rgb(234, 246, 244)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": "rgba(255, 255, 255, 0.03)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparaît avec la fenêtre"
+  },
+  {
+   "id": "scene4__code-get",
+   "scene": "scene4",
+   "name": "code-get",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 629,
+    "y": 310,
+    "w": 518,
+    "h": 27
+   },
+   "z": 2,
+   "png": "scene4__code-get.png",
+   "png_px": {
+    "w": 1554,
+    "h": 81,
+    "scale": 3
+   },
+   "svg": "svg/scene4__code-get.svg",
+   "text": "GET /api/v1/clients?status=active",
+   "style": {
+    "color": "#cfe9e5",
+    "color_raw": "rgb(207, 233, 229)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "14.5px",
+    "fontWeight": "400",
+    "lineHeight": "26.825px",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Frappe ligne par ligne"
+  },
+  {
+   "id": "scene4__code-status",
+   "scene": "scene4",
+   "name": "code-status",
+   "type": "shape+text",
+   "tag": "div",
+   "bbox": {
+    "x": 629,
+    "y": 347,
+    "w": 518,
+    "h": 27
+   },
+   "z": 3,
+   "png": "scene4__code-status.png",
+   "png_px": {
+    "w": 1554,
+    "h": 81,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "200 OK · application/json",
+   "style": {
+    "color": "#5e817c",
+    "color_raw": "rgb(94, 129, 124)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "14.5px",
+    "fontWeight": "400",
+    "lineHeight": "26.825px",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Après la requête"
+  },
+  {
+   "id": "scene4__code-json",
+   "scene": "scene4",
+   "name": "code-json",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 629,
+    "y": 380,
+    "w": 518,
+    "h": 164
+   },
+   "z": 2,
+   "png": "scene4__code-json.png",
+   "png_px": {
+    "w": 1554,
+    "h": 492,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "{ id: 1042, company: Northbeam, commission: 630 }",
+   "style": {
+    "color": "#cfe9e5",
+    "color_raw": "rgb(207, 233, 229)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "14.5px",
+    "fontWeight": "400",
+    "lineHeight": "26.825px",
+    "letterSpacing": "normal",
+    "borderRadius": "12px",
+    "background": "rgba(0, 0, 0, 0.28)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition ligne par ligne"
+  },
+  {
+   "id": "scene4__magic-link",
+   "scene": "scene4",
+   "name": "magic-link",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 943,
+    "y": 537,
+    "w": 247,
+    "h": 54
+   },
+   "z": 6,
+   "png": "scene4__magic-link.png",
+   "png_px": {
+    "w": 741,
+    "h": 162,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Magic link · /share/8f2a…",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "15px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "999px",
+    "background": "rgb(255, 255, 255)",
+    "boxShadow": "0 30px 70px -24px rgba(4,32,30,.45), 0 8px 24px -12px rgba(4,32,30,.25)",
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Glisse depuis la droite"
+  },
+  {
+   "id": "scene5__decor-polygon",
+   "scene": "scene5",
+   "name": "decor-polygon",
+   "type": "vector",
+   "tag": "svg",
+   "bbox": {
+    "x": 0,
+    "y": 0,
+    "w": 1280,
+    "h": 800
+   },
+   "z": 1,
+   "png": null,
+   "png_px": null,
+   "svg": "svg/decor-polygon-light.svg",
+   "text": null,
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Parallaxe lente / rotation subtile en boucle"
+  },
+  {
+   "id": "scene5__logo-lockup",
+   "scene": "scene5",
+   "name": "logo-lockup",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 64,
+    "y": 54,
+    "w": 177,
+    "h": 36
+   },
+   "z": 4,
+   "png": "scene5__logo-lockup.png",
+   "png_px": {
+    "w": 531,
+    "h": 108,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "BACKHURRY",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + montée 8px"
+  },
+  {
+   "id": "scene5__logo-gem",
+   "scene": "scene5",
+   "name": "logo-gem",
+   "type": "image",
+   "tag": "img",
+   "bbox": {
+    "x": 64,
+    "y": 54,
+    "w": 36,
+    "h": 36
+   },
+   "z": 4,
+   "png": "scene5__logo-gem.png",
+   "png_px": {
+    "w": 108,
+    "h": 108,
+    "scale": 3
+   },
+   "svg": "svg/logo-gem.svg",
+   "text": null,
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Entrée scale 0.8→1 + légère rotation"
+  },
+  {
+   "id": "scene5__wordmark",
+   "scene": "scene5",
+   "name": "wordmark",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 112,
+    "y": 61,
+    "w": 129,
+    "h": 23
+   },
+   "z": 4,
+   "png": "scene5__wordmark.png",
+   "png_px": {
+    "w": 387,
+    "h": 69,
+    "scale": 3
+   },
+   "svg": "svg/scene5__wordmark.svg",
+   "text": "BACKHURRY",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "18px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "2.88px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu depuis la gauche (lettres espacées)"
+  },
+  {
+   "id": "scene5__footer-url",
+   "scene": "scene5",
+   "name": "footer-url",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 730,
+    "w": 170,
+    "h": 20
+   },
+   "z": 4,
+   "png": "scene5__footer-url.png",
+   "png_px": {
+    "w": 510,
+    "h": 60,
+    "scale": 3
+   },
+   "svg": "svg/scene5__footer-url.svg",
+   "text": "app.backhurry.com",
+   "style": {
+    "color": "#6e8c87",
+    "color_raw": "rgb(110, 140, 135)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "15px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu tardif"
+  },
+  {
+   "id": "scene5__badge",
+   "scene": "scene5",
+   "name": "badge",
+   "type": "shape+text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 263,
+    "w": 190,
+    "h": 37
+   },
+   "z": 4,
+   "png": "scene5__badge.png",
+   "png_px": {
+    "w": 570,
+    "h": 111,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Un prix simple",
+   "style": {
+    "color": "#00796b",
+    "color_raw": "rgb(0, 121, 107)",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": "14px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "1.96px",
+    "borderRadius": "999px",
+    "background": "rgb(224, 242, 241)",
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + scale 0.96→1"
+  },
+  {
+   "id": "scene5__title-line1",
+   "scene": "scene5",
+   "name": "title-line1",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 317,
+    "w": 530,
+    "h": 67
+   },
+   "z": 4,
+   "png": "scene5__title-line1.png",
+   "png_px": {
+    "w": 1590,
+    "h": 201,
+    "scale": 3
+   },
+   "svg": "svg/scene5__title-line1.svg",
+   "text": "Un prix.",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "64px",
+    "fontWeight": "700",
+    "lineHeight": "66.56px",
+    "letterSpacing": "-1.28px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Apparition mot par mot, montée 20px + fondu"
+  },
+  {
+   "id": "scene5__title-line2",
+   "scene": "scene5",
+   "name": "title-line2",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 64,
+    "y": 384,
+    "w": 530,
+    "h": 67
+   },
+   "z": 4,
+   "png": "scene5__title-line2.png",
+   "png_px": {
+    "w": 1590,
+    "h": 201,
+    "scale": 3
+   },
+   "svg": "svg/scene5__title-line2.svg",
+   "text": "Tout est inclus.",
+   "style": {
+    "color": "#00796b",
+    "color_raw": "rgb(0, 121, 107)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "64px",
+    "fontWeight": "700",
+    "lineHeight": "66.56px",
+    "letterSpacing": "-1.28px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Idem ligne 1, +0.12s"
+  },
+  {
+   "id": "scene5__subtitle",
+   "scene": "scene5",
+   "name": "subtitle",
+   "type": "text",
+   "tag": "p",
+   "bbox": {
+    "x": 64,
+    "y": 472,
+    "w": 400,
+    "h": 65
+   },
+   "z": 4,
+   "png": "scene5__subtitle.png",
+   "png_px": {
+    "w": 1200,
+    "h": 195,
+    "scale": 3
+   },
+   "svg": "svg/scene5__subtitle.svg",
+   "text": "Annulable à tout moment · Sans engagement.",
+   "style": {
+    "color": "#3d605a",
+    "color_raw": "rgb(61, 96, 90)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "21px",
+    "fontWeight": "400",
+    "lineHeight": "32.55px",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu + montée légère après le titre"
+  },
+  {
+   "id": "scene5__pricing-card",
+   "scene": "scene5",
+   "name": "pricing-card",
+   "type": "container",
+   "tag": "div",
+   "bbox": {
+    "x": 747,
+    "y": 198,
+    "w": 380,
+    "h": 404
+   },
+   "z": 2,
+   "png": "scene5__pricing-card.png",
+   "png_px": {
+    "w": 1140,
+    "h": 1212,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Carte tarif : 9 € /mois + 4 lignes cochées + bouton + mention",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "30px",
+    "background": "rgb(255, 255, 255)",
+    "boxShadow": "0 30px 70px -24px rgba(4,32,30,.45), 0 8px 24px -12px rgba(4,32,30,.25)",
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Échelle 0.96→1 + ombre"
+  },
+  {
+   "id": "scene5__price",
+   "scene": "scene5",
+   "name": "price",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 782,
+    "y": 231,
+    "w": 95,
+    "h": 82
+   },
+   "z": 4,
+   "png": "scene5__price.png",
+   "png_px": {
+    "w": 285,
+    "h": 246,
+    "scale": 3
+   },
+   "svg": "svg/scene5__price.svg",
+   "text": "9 €",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Space Grotesk",
+    "fontSize": "64px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "-1.28px",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pop / compteur sur « 9 € »"
+  },
+  {
+   "id": "scene5__price-per",
+   "scene": "scene5",
+   "name": "price-per",
+   "type": "text",
+   "tag": "span",
+   "bbox": {
+    "x": 883,
+    "y": 273,
+    "w": 201,
+    "h": 26
+   },
+   "z": 4,
+   "png": "scene5__price-per.png",
+   "png_px": {
+    "w": 603,
+    "h": 78,
+    "scale": 3
+   },
+   "svg": "svg/scene5__price-per.svg",
+   "text": "/mois · par utilisateur",
+   "style": {
+    "color": "#6e8c87",
+    "color_raw": "rgb(110, 140, 135)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "20px",
+    "fontWeight": "600",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu"
+  },
+  {
+   "id": "scene5__feat-1",
+   "scene": "scene5",
+   "name": "feat-1",
+   "type": "text",
+   "tag": "li",
+   "bbox": {
+    "x": 782,
+    "y": 335,
+    "w": 310,
+    "h": 22
+   },
+   "z": 4,
+   "png": "scene5__feat-1.png",
+   "png_px": {
+    "w": 930,
+    "h": 66,
+    "scale": 3
+   },
+   "svg": "svg/scene5__feat-1.svg",
+   "text": "Champs & formules illimités",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16.5px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Coche qui s'allume (1)"
+  },
+  {
+   "id": "scene5__feat-2",
+   "scene": "scene5",
+   "name": "feat-2",
+   "type": "text",
+   "tag": "li",
+   "bbox": {
+    "x": 782,
+    "y": 370,
+    "w": 310,
+    "h": 22
+   },
+   "z": 4,
+   "png": "scene5__feat-2.png",
+   "png_px": {
+    "w": 930,
+    "h": 66,
+    "scale": 3
+   },
+   "svg": "svg/scene5__feat-2.svg",
+   "text": "Assistant IA intégré",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16.5px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Coche (2)"
+  },
+  {
+   "id": "scene5__feat-3",
+   "scene": "scene5",
+   "name": "feat-3",
+   "type": "text",
+   "tag": "li",
+   "bbox": {
+    "x": 782,
+    "y": 405,
+    "w": 310,
+    "h": 22
+   },
+   "z": 4,
+   "png": "scene5__feat-3.png",
+   "png_px": {
+    "w": 930,
+    "h": 66,
+    "scale": 3
+   },
+   "svg": "svg/scene5__feat-3.svg",
+   "text": "API REST & liens magiques",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16.5px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Coche (3)"
+  },
+  {
+   "id": "scene5__feat-4",
+   "scene": "scene5",
+   "name": "feat-4",
+   "type": "text",
+   "tag": "li",
+   "bbox": {
+    "x": 782,
+    "y": 440,
+    "w": 310,
+    "h": 22
+   },
+   "z": 4,
+   "png": "scene5__feat-4.png",
+   "png_px": {
+    "w": 930,
+    "h": 66,
+    "scale": 3
+   },
+   "svg": "svg/scene5__feat-4.svg",
+   "text": "Toutes les fonctions, dès le 1er jour",
+   "style": {
+    "color": "#08312c",
+    "color_raw": "rgb(8, 49, 44)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "16.5px",
+    "fontWeight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Coche (4)"
+  },
+  {
+   "id": "scene5__price-cta",
+   "scene": "scene5",
+   "name": "price-cta",
+   "type": "shape+text",
+   "tag": "div",
+   "bbox": {
+    "x": 782,
+    "y": 488,
+    "w": 310,
+    "h": 52
+   },
+   "z": 4,
+   "png": "scene5__price-cta.png",
+   "png_px": {
+    "w": 930,
+    "h": 156,
+    "scale": 3
+   },
+   "svg": null,
+   "text": "Commencer",
+   "style": {
+    "color": "#ffffff",
+    "color_raw": "rgb(255, 255, 255)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "17.5px",
+    "fontWeight": "700",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "14px",
+    "background": "linear-gradient(120deg, #00897B, #00695C)",
+    "boxShadow": "0 12px 26px -12px rgba(0,105,92,.6)",
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Pop + ombre"
+  },
+  {
+   "id": "scene5__price-note",
+   "scene": "scene5",
+   "name": "price-note",
+   "type": "text",
+   "tag": "div",
+   "bbox": {
+    "x": 782,
+    "y": 554,
+    "w": 310,
+    "h": 18
+   },
+   "z": 4,
+   "png": "scene5__price-note.png",
+   "png_px": {
+    "w": 930,
+    "h": 54,
+    "scale": 3
+   },
+   "svg": "svg/scene5__price-note.svg",
+   "text": "Annulable à tout moment · Sans engagement",
+   "style": {
+    "color": "#6e8c87",
+    "color_raw": "rgb(110, 140, 135)",
+    "fontFamily": "Plus Jakarta Sans",
+    "fontSize": "14px",
+    "fontWeight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "borderRadius": "0px",
+    "background": null,
+    "boxShadow": null,
+    "opacity": "1"
+   },
+   "animate": true,
+   "animation_hint": "Fondu tardif"
+  }
+ ]
+}

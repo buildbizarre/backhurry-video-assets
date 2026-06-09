@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BackHurry — Fiche technique de décomposition</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+  :root{ --t50:#E0F2F1;--t500:#009688;--t600:#00897B;--t700:#00796B;--ink:#08312C;--ink-soft:#3D605A;--muted:#6E8C87;--line:#DCEAE7;--paper:#F4F8F7;--card:#FFFFFF;--r-lg:22px;--shadow-sm:0 1px 2px rgba(8,49,44,.06),0 2px 6px rgba(8,49,44,.05); }
+  body{ margin:0; background:var(--paper); font-family:'Plus Jakarta Sans',sans-serif; color:var(--ink); }
+  .wrap{ max-width:1180px; margin:0 auto; padding:56px 40px 100px; }
+  h1{ font-family:'Space Grotesk',sans-serif; font-size:40px; letter-spacing:-.02em; margin:0 0 6px; }
+  h2{ font-family:'Space Grotesk',sans-serif; font-size:26px; letter-spacing:-.01em; margin:54px 0 6px; display:flex; align-items:center; gap:12px; }
+  h3{ font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:34px 0 14px; }
+  .lede{ font-size:18px; color:var(--ink-soft); max-width:760px; line-height:1.6; }
+  .mono{ font-family:'JetBrains Mono',monospace; }
+  .pill{ display:inline-flex; align-items:center; gap:7px; background:var(--card); border:1px solid var(--line); border-radius:999px; padding:6px 13px; font-size:13px; font-weight:600; }
+  .head-card{ background:var(--card); border:1px solid var(--line); border-radius:var(--r-lg); padding:26px 28px; box-shadow:var(--shadow-sm); margin-top:22px; }
+  .grid-tok{ display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:12px; }
+  .sw{ border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--card); }
+  .sw .c{ height:54px; } .sw .l{ padding:8px 10px; font-size:12px; }
+  .sw .l b{ display:block; font-family:'JetBrains Mono',monospace; font-size:12.5px; }
+  .sw .l span{ color:var(--muted); font-family:'JetBrains Mono',monospace; }
+  .scene-bar{ width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:#fff;font-family:'Space Grotesk';font-weight:700;font-size:15px; }
+  table.idx{ width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  table.idx th{ text-align:left; font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding:11px 14px; border-bottom:1px solid var(--line); background:#FAFDFC; }
+  table.idx td{ padding:10px 14px; border-bottom:1px solid var(--line); font-size:13.5px; vertical-align:middle; }
+  table.idx tr:last-child td{ border-bottom:none; }
+  .thumb{ width:104px; height:64px; border-radius:8px; border:1px solid var(--line);
+    background-image:linear-gradient(45deg,#eef3f2 25%,transparent 25%),linear-gradient(-45deg,#eef3f2 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#eef3f2 75%),linear-gradient(-45deg,transparent 75%,#eef3f2 75%);
+    background-size:14px 14px; background-position:0 0,0 7px,7px -7px,-7px 0; display:grid; place-items:center; }
+  .thumb.dark{ background:#0a2b28; }
+  .thumb img{ max-width:96px; max-height:56px; display:block; }
+  .nm{ font-family:'JetBrains Mono',monospace; font-size:12.5px; font-weight:600; }
+  .ty{ display:inline-block; font-size:11px; font-weight:700; padding:2px 8px; border-radius:6px; background:var(--t50); color:var(--t700); }
+  .ty.container{ background:#EEF1F5; color:#5b6b80; } .ty.image{ background:#FFF3E6; color:#C2651F; }
+  .ty.vector{ background:#F3ECFF; color:#7C5CCB; } .ty.shapetext{ background:#E6F7F1; color:#1F8A5B; }
+  .files{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--muted); }
+  .files a{ color:var(--t600); text-decoration:none; } .files a:hover{ text-decoration:underline; }
+  .anim{ color:var(--ink-soft); font-size:13px; }
+  .muted{ color:var(--muted); }
+  .legend{ display:flex; gap:18px; flex-wrap:wrap; margin:8px 0 0; font-size:13px; color:var(--ink-soft); }
+  code{ font-family:'JetBrains Mono',monospace; background:#EAF2F0; padding:1px 6px; border-radius:5px; font-size:12.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="pill mono"><span style="width:8px;height:8px;border-radius:50%;background:var(--t500);display:inline-block"></span> BACKHURRY · DÉCOMPOSITION</div>
+  <h1>Fiche technique — assets animables</h1>
+  <p class="lede">Décomposition des 5 visuels français en éléments individuels exportés. Chaque élément&nbsp;: un <b>PNG transparent ×3</b> (détouré au plus juste) et, pour les éléments vectoriels, un <b>SVG</b>. Repère commun&nbsp;: <span class="mono">1280 × 800</span> (origine haut-gauche). Pour le repère pixel des PNG, multipliez x/y/w/h par 3.</p>
+
+  <div class="head-card">
+    <div style="display:flex;gap:30px;flex-wrap:wrap">
+      <div><div class="muted mono" style="font-size:12px">CANVAS</div><div style="font-size:22px;font-weight:700" class="mono">1280×800</div></div>
+      <div><div class="muted mono" style="font-size:12px">ÉCHELLE PNG</div><div style="font-size:22px;font-weight:700" class="mono">×3</div></div>
+      <div><div class="muted mono" style="font-size:12px">ÉLÉMENTS</div><div style="font-size:22px;font-weight:700" id="count">…</div></div>
+      <div><div class="muted mono" style="font-size:12px">SCÈNES</div><div style="font-size:22px;font-weight:700">5</div></div>
+    </div>
+  </div>
+
+  <h2>Tokens</h2>
+  <h3>Palette teal</h3>
+  <div class="grid-tok" id="teal"></div>
+  <h3>Encres · surfaces · fonds · accent</h3>
+  <div class="grid-tok" id="other"></div>
+  <h3>Typographies</h3>
+  <div id="fonts" class="legend"></div>
+  <h3>Rayons · ombres</h3>
+  <div id="radii" class="legend"></div>
+
+  <div id="scenes"></div>
+
+  <h2 style="margin-top:60px">Fichiers</h2>
+  <p class="lede" style="font-size:15px">
+    <code>tokens.json</code> — tous les tokens · <code>manifest_global.json</code> — index complet ·
+    <code>manifest_sceneN.json</code> — par scène · <code>sceneN__&lt;element&gt;.png</code> — PNG ×3 transparents ·
+    <code>../svg/</code> — SVG vectoriels (textes, logo, polygone, formule, icônes, fonds).
+  </p>
+</div>
+
+<script>
+const SCOL={scene1:'#00897B',scene2:'#26A69A',scene3:'#00796B',scene4:'#063432',scene5:'#00695C'};
+const SNAME={scene1:'01 · Cover',scene2:'02 · Describe → AI builds',scene3:'03 · Fields + formules',scene4:'04 · REST API partout',scene5:'05 · Pricing simple'};
+const DARK={scene1:1,scene4:1};
+function tyClass(t){ return t==='shape+text'?'shapetext':t; }
+(async function(){
+  const tok=await (await fetch('tokens.json')).json();
+  // teal swatches
+  const teal=document.getElementById('teal');
+  for(const [k,v] of Object.entries(tok.colors.teal)){
+    teal.insertAdjacentHTML('beforeend',`<div class="sw"><div class="c" style="background:${v}"></div><div class="l"><b>${k}</b><span>${v}</span></div></div>`);
+  }
+  const other=document.getElementById('other');
+  const merge={...tok.colors.ink,...tok.colors.surface,...tok.colors.dark,...tok.colors.accent};
+  for(const [k,v] of Object.entries(merge)){
+    const dark=['ink','abyss','abyss-2','ink-soft'].includes(k);
+    other.insertAdjacentHTML('beforeend',`<div class="sw"><div class="c" style="background:${v}"></div><div class="l"><b>${k}</b><span>${v}</span></div></div>`);
+  }
+  const fonts=document.getElementById('fonts');
+  for(const [k,f] of Object.entries(tok.fonts)){ if(k==='google_import')continue;
+    fonts.insertAdjacentHTML('beforeend',`<span class="pill" style="font-family:'${f.family}'">${f.family} <span class="muted mono" style="font-weight:400">${k}</span></span>`);
+  }
+  const radii=document.getElementById('radii');
+  for(const [k,v] of Object.entries(tok.radii_px)) radii.insertAdjacentHTML('beforeend',`<span class="pill mono">${k}: ${v}${typeof v==='number'?'px':''}</span>`);
+
+  let total=0;
+  const host=document.getElementById('scenes');
+  for(const s of ['scene1','scene2','scene3','scene4','scene5']){
+    const m=await (await fetch('manifest_'+s+'.json')).json();
+    total+=m.elements.length;
+    let rows='';
+    for(const e of m.elements){
+      const dark=DARK[s]?' dark':'';
+      const png=e.png?`<div class="thumb${dark}"><img src="${e.png.replace('assets/export/','')}" loading="lazy" alt=""></div>`:`<div class="thumb${dark}"><span class="muted mono" style="font-size:10px">SVG</span></div>`;
+      const files=[];
+      if(e.png) files.push(`<a href="${e.png.replace('assets/export/','')}">PNG</a> <span class="muted">${e.png_px.w}×${e.png_px.h}</span>`);
+      if(e.svg) files.push(`<a href="${e.svg.replace('assets/svg/','svg/')}">SVG</a>`);
+      rows+=`<tr>
+        <td>${png}</td>
+        <td><div class="nm">${e.name}</div><div class="muted mono" style="font-size:11px">z:${e.z}</div></td>
+        <td><span class="ty ${tyClass(e.type)}">${e.type}</span></td>
+        <td class="mono" style="font-size:12px">${e.bbox.x},${e.bbox.y}<br><span class="muted">${e.bbox.w}×${e.bbox.h}</span></td>
+        <td class="files">${files.join('<br>')}</td>
+        <td class="anim">${e.animation_hint||''}</td>
+      </tr>`;
+    }
+    host.insertAdjacentHTML('beforeend',
+      `<h2><span class="scene-bar" style="background:${SCOL[s]}">${s.slice(-1)}</span> ${SNAME[s]} <span class="muted mono" style="font-size:13px;font-weight:500">${m.elements.length} éléments · fond ${DARK[s]?'foncé':'clair'}</span></h2>
+       <table class="idx"><thead><tr><th>Aperçu</th><th>Élément</th><th>Type</th><th>x,y · w×h</th><th>Fichiers</th><th>Animation suggérée</th></tr></thead><tbody>${rows}</tbody></table>`);
+  }
+  document.getElementById('count').textContent=total;
+})();
+</script>
+</body>
+</html>
